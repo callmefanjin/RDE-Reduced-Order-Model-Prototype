@@ -2,6 +2,8 @@
 
 This Python prototype combines a one-dimensional Zeldovich–von Neumann–Döring (ZND) calculation with a two-dimensional method of characteristics for the unwrapped flow in a rotating detonation combustor. The ZND endpoint supplies the post-detonation state, and variable-specific-heat Prandtl–Meyer expansion supplies the characteristic inlet states. The outer iteration adjusts the injection velocity and the Mach number upstream of the oblique shock to match the refill-onset pressure and close the periodic flow solution.
 
+[Theory and solver notes](docs/RDE_solvers.md) cover the wave structure, periodic solution, and governing equations. The notes also outline a two-phase extension.
+
 ## 92 mm detonation-height case
 
 This example uses the Ó Conaire et al. hydrogen oxidation mechanism from the University of Galway's Hydrogen (2004) release. The Cantera mechanism file is an external input. [Mechanism paper](https://doi.org/10.1002/kin.20036) · [Mechanism archive](https://nuigalway.ie/combustionchemistrycentre/mechanismdownloads/)

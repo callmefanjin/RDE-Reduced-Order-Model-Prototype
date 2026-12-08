@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" role="img" aria-labelledby="title description">
+  <title id="title">RDE wave structure in the wave-fixed frame</title>
+  <desc id="description">An unwrapped, single-wave period centered on the triple point. The detonation front, oblique shock, and slip line meet at the triple point. The refill interface joins that point to the injection wall and bounds the fresh mixture ahead of the detonation. The region between the oblique shock and slip line contains shocked products from the preceding cycle.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#526373" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="injection-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 1 1 L 8 5 L 1 9" fill="none" stroke="#26745d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1260" height="640" fill="#ffffff"/>
+  <g font-family="Arial, 'DejaVu Sans', sans-serif">
+    <text x="46" y="53" font-size="31" font-weight="700" fill="#1b2b38">RDE wave structure</text>
+    <text x="46" y="80" font-size="16" fill="#526373">Wave-fixed frame · Unwrapped annulus</text>
+
+    <!-- One periodic window with the triple point centered horizontally. -->
+    <g>
+      <path d="M 140 154 H 759 L 630 327 L 162 500 H 140 Z" fill="#f0f4f8"/>
+      <path d="M 665 500 L 630 327 L 900 154 H 1120 V 500 Z" fill="#eaf0f7"/>
+      <path d="M 630 327 L 759 154 H 900 Z" fill="#f7ecdf"/>
+      <path d="M 162 500 L 630 327 L 665 500 Z" fill="#e4f2eb"/>
+    </g>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 140 154 H 1120 M 140 500 H 1120" stroke="#415462" stroke-width="2"/>
+      <path d="M 140 155 V 499 M 1120 155 V 499" stroke="#8696a6" stroke-width="1.2" stroke-dasharray="5 6"/>
+      <path d="M 665 500 L 630 327" stroke="#243953" stroke-width="4"/>
+      <path d="M 630 327 L 759 154" stroke="#a43540" stroke-width="4"/>
+      <path d="M 630 327 L 900 154" stroke="#27735f" stroke-width="3.5" stroke-dasharray="15 6 2 6"/>
+      <path d="M 162 500 L 630 327" stroke="#246998" stroke-width="3.5" stroke-dasharray="12 7"/>
+    </g>
+
+    <g fill="#ffffff" stroke="#243953" stroke-width="2.3">
+      <circle cx="630" cy="327" r="5.3"/>
+      <circle cx="162" cy="500" r="4.8"/>
+    </g>
+
+    <g font-size="18" font-weight="700">
+      <text x="630" y="134" fill="#415462" text-anchor="middle">Chamber exit</text>
+      <text x="524" y="224" fill="#a43540">Oblique shock</text>
+      <text x="890" y="233" fill="#27735f">Slip line</text>
+      <text x="489" y="315" fill="#243953">Triple point</text>
+      <text x="726" y="411" fill="#243953">Detonation front</text>
+      <text x="348" y="382" fill="#246998">Refill interface</text>
+      <text x="169" y="540" fill="#246998">Refill point</text>
+    </g>
+    <g fill="none" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 652 219 H 710" stroke="#a43540"/>
+      <path d="M 883 227 H 856 L 793 222.6" stroke="#27735f"/>
+      <path d="M 591 310 H 607 L 625 324" stroke="#526373"/>
+      <path d="M 719 405 H 646" stroke="#526373"/>
+      <path d="M 417 388 L 432 400" stroke="#246998"/>
+      <path d="M 162 505 V 525" stroke="#246998"/>
+    </g>
+
+    <g text-anchor="middle">
+      <text x="780" y="182" fill="#72533c" font-size="14.5" font-weight="700">Shocked</text>
+      <text x="780" y="201" fill="#72533c" font-size="14.5" font-weight="700">products</text>
+      <text x="357" y="247" fill="#334f67" font-size="21" font-weight="700">Expanded products</text>
+      <text x="357" y="272" fill="#526a80" font-size="16">Previous cycle</text>
+      <text x="912" y="302" fill="#334f67" font-size="22" font-weight="700">Post-detonation products</text>
+      <text x="912" y="329" fill="#526a80" font-size="16">Expansion region</text>
+      <text x="484" y="455" fill="#26634f" font-size="20" font-weight="700">Fresh mixture</text>
+      <text x="453" y="552" fill="#26634f" font-size="15">Injection</text>
+      <text x="888" y="532" fill="#415462" font-size="15">Injection wall</text>
+    </g>
+
+    <g fill="none" stroke="#26745d" stroke-width="1.6" marker-end="url(#injection-arrow)">
+      <path d="M 291 532 V 509"/>
+      <path d="M 399 532 V 509"/>
+      <path d="M 507 532 V 509"/>
+      <path d="M 615 532 V 509"/>
+    </g>
+
+    <g stroke="#8a9aa7" fill="none" stroke-width="1.1">
+      <path d="M 140 549 V 590 M 1120 549 V 590"/>
+      <path d="M 141 582 H 1119" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    </g>
+    <rect x="540" y="568" width="180" height="24" fill="#ffffff"/>
+    <text x="630" y="587" fill="#526373" font-size="15" text-anchor="middle">One wave period, 2πR</text>
+
+    <g fill="none" stroke="#526373" stroke-width="1.45" marker-end="url(#arrow)">
+      <path d="M 57 579 H 107"/>
+      <path d="M 57 579 V 526"/>
+    </g>
+    <g fill="#526373" font-size="15" font-style="italic" font-weight="700">
+      <text x="114" y="584">x</text>
+      <text x="52" y="518">y</text>
+    </g>
+  </g>
+</svg>
